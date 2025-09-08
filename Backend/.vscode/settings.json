@@ -1,0 +1,28 @@
+{
+  "java.compile.nullAnalysis.mode": "automatic",
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "cSpell.words": [
+    "Configurer",
+    "consigo",
+    "conversar",
+    "datasource",
+    "debe",
+    "España",
+    "estar",
+    "jdbc",
+    "mismo",
+    "nullable",
+    "pertenecer",
+    "polgs",
+    "postgres",
+    "postgresql",
+    "profesional",
+    "puede",
+    "puntuación",
+    "simultáneamente",
+    "springframework",
+    "thymeleaf",
+    "ubicación",
+    "usuario"
+  ]
+}

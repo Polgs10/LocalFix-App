@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-LocalFixApplication<LocalFix>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "backend.polgs.LocalFix.LocalFixApplication",
+            "projectName": "LocalFix",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
